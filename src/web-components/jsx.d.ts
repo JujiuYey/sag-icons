@@ -25,6 +25,8 @@ export interface SagIconAttrs {
   name: IconName | (string & {});
   /** 透传 class,加 "is-active" 切到彩色态 */
   class?: string;
+  /** 内联样式,可用于覆盖默认尺寸 */
+  style?: import("react").CSSProperties;
   /** 无障碍标签(会应用到内部 <svg>) */
   "aria-label"?: string;
   "aria-hidden"?: "true" | "false";

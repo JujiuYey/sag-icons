@@ -1,4 +1,9 @@
-import { ICON_NAMES, type IconName } from "../../src/data";
+import {
+  ICON_NAMES,
+  ICON_CATEGORIES,
+  type CategoryKey,
+  type IconName,
+} from "../../src/data";
 import "@sag/icons";
 
 interface IconCardProps {
@@ -65,7 +70,10 @@ export default function IconCard({ name }: IconCardProps) {
   );
 }
 
-export function IconGrid() {
+export function IconGrid({ category }: { category?: CategoryKey } = {}) {
+  const names: readonly IconName[] = category
+    ? ICON_CATEGORIES[category]
+    : ICON_NAMES;
   return (
     <div
       style={{
@@ -74,7 +82,7 @@ export function IconGrid() {
         gap: "12px",
       }}
     >
-      {ICON_NAMES.map((name) => (
+      {names.map((name) => (
         <IconCard key={name} name={name} />
       ))}
     </div>
