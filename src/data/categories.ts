@@ -1,7 +1,7 @@
 import { type IconName } from "./index";
 
 /**
- * 图标按 6 大类分组,供侧边栏 / 预览页分类展示。
+ * 图标按 8 大类分组,供侧边栏 / 预览页分类展示。
  *
  * 与 docs/icons/*.mdx 页面一一对应,新增图标时请同步更新对应分类。
  */
@@ -61,8 +61,39 @@ export const ICON_CATEGORIES = {
     "chevron-right",
     "chevron-down",
   ],
-  /** 媒体与情感 */
-  media: ["eye", "heart", "star"],
+  /** 媒体 - 音视频播放与情感图标 */
+  media: [
+    "eye",
+    "heart",
+    "star",
+    "music",
+    "video",
+    "mic",
+    "mic-off",
+    "camera",
+    "play",
+    "pause",
+    "skip-forward",
+    "skip-back",
+    "stop",
+    "volume",
+    "volume-off",
+  ],
+  /** 设备 - 硬件与连接 */
+  devices: [
+    "laptop",
+    "mobile",
+    "tablet",
+    "screen",
+    "printer",
+    "mouse",
+    "keyboard",
+    "hard-drive",
+    "server",
+    "battery",
+    "wifi",
+    "bluetooth",
+  ],
   /** 状态与反馈 */
   status: [
     "alert",

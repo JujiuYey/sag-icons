@@ -52,6 +52,30 @@ import { success } from "./success";
 import { error } from "./error";
 import { notification } from "./notification";
 import { lock } from "./lock";
+import { music } from "./music";
+import { video } from "./video";
+import { mic } from "./mic";
+import { micOff } from "./mic-off";
+import { camera } from "./camera";
+import { play } from "./play";
+import { pause } from "./pause";
+import { skipForward } from "./skip-forward";
+import { skipBack } from "./skip-back";
+import { stop } from "./stop";
+import { volume } from "./volume";
+import { volumeOff } from "./volume-off";
+import { laptop } from "./laptop";
+import { mobile } from "./mobile";
+import { tablet } from "./tablet";
+import { screen } from "./screen";
+import { printer } from "./printer";
+import { mouse } from "./mouse";
+import { keyboard } from "./keyboard";
+import { hardDrive } from "./hard-drive";
+import { server } from "./server";
+import { battery } from "./battery";
+import { wifi } from "./wifi";
+import { bluetooth } from "./bluetooth";
 
 /**
  * 全部图标的 inner SVG 内容。键名即 `<sag-icon name="..." />` 接受的合法值。
@@ -112,6 +136,30 @@ export const ICON_PATHS = {
   error,
   notification,
   lock,
+  music,
+  video,
+  mic,
+  "mic-off": micOff,
+  camera,
+  play,
+  pause,
+  "skip-forward": skipForward,
+  "skip-back": skipBack,
+  stop,
+  volume,
+  "volume-off": volumeOff,
+  laptop,
+  mobile,
+  tablet,
+  screen,
+  printer,
+  mouse,
+  keyboard,
+  "hard-drive": hardDrive,
+  server,
+  battery,
+  wifi,
+  bluetooth,
 } as const;
 
 export type IconName = keyof typeof ICON_PATHS;

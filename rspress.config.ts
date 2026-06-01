@@ -28,6 +28,10 @@ const ICONS = {
     `<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" />
      <circle cx="12" cy="12" r="3.5" fill="currentColor" stroke="none" />`,
   ),
+  devices: icon(
+    `<rect x="4" y="5" width="16" height="11" rx="1.5" />
+     <path d="M2 19h20" />`,
+  ),
   status: icon(
     `<circle cx="12" cy="12" r="9" />
      <path d="M12 8v5" />`,
@@ -83,6 +87,7 @@ export default defineConfig({
             { text: "文件", link: "/icons/files", tag: ICONS.files },
             { text: "编辑操作", link: "/icons/actions", tag: ICONS.actions },
             { text: "媒体", link: "/icons/media", tag: ICONS.media },
+            { text: "设备", link: "/icons/devices", tag: ICONS.devices },
             { text: "状态反馈", link: "/icons/status", tag: ICONS.status },
           ],
         },
