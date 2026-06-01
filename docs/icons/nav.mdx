@@ -1,0 +1,80 @@
+import * as svgIconStyles from "../src/lib/svg-icon.css";
+import { IconGrid } from "../../src/docs-components/IconCard";
+
+# Nav Icons
+
+来自 geo-matrix-web 的自定义 SVG 图标，支持多色块和响应式尺寸。
+
+## Preview
+
+<IconGrid />
+
+## Installation
+
+```bash
+npm install @sag/icons
+```
+
+## Usage
+
+### Basic
+
+```tsx
+import { WorkbenchIcon } from '@sag/icons';
+import '@sag/icons/css/svg-icon.css';
+
+// Default (gray)
+<WorkbenchIcon />
+
+// Active (colored)
+<WorkbenchIcon className="is-active" />
+```
+
+### With Tailwind
+
+```tsx
+<WorkbenchIcon className="text-blue-500" />
+```
+
+### Responsive Sizing
+
+```tsx
+<div className="group-data-[collapsible=icon]:!size-6">
+  <WorkbenchIcon />
+</div>
+```
+
+## Color States
+
+Icons have two color states controlled by the `is-active` class:
+
+| State | Usage | Appearance |
+|-------|-------|------------|
+| Default | No class | Gray |
+| Active | `className="is-active"` | Colored |
+
+The activation is controlled by the consumer. For example, with `@tanstack/react-router`:
+
+```tsx
+<Link
+  to="/workbench"
+  activeProps={{ className: 'is-active' }}
+>
+  <WorkbenchIcon />
+</Link>
+```
+
+## Color Customization
+
+Override CSS variables to customize colors:
+
+```css
+:root {
+  --sag-icon-blue: #3b82f6;
+  --sag-icon-cyan: #06b6d4;
+  --sag-icon-green: #22c55e;
+  --sag-icon-amber: #f59e0b;
+  --sag-icon-white: #ffffff;
+  --sag-icon-default: #9ca3af;
+}
+```

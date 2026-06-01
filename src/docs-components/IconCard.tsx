@@ -1,0 +1,77 @@
+import { ICON_NAMES, type IconName } from "../../src/data";
+import "@sag/icons";
+
+interface IconCardProps {
+  name: IconName;
+}
+
+const cardStyle: React.CSSProperties = {
+  display: "flex",
+  flexDirection: "column",
+  alignItems: "center",
+  gap: "8px",
+  padding: "16px",
+  border: "1px solid #e5e7eb",
+  borderRadius: "8px",
+};
+
+const rowStyle: React.CSSProperties = {
+  display: "flex",
+  gap: "16px",
+  alignItems: "center",
+};
+
+const colStyle: React.CSSProperties = {
+  display: "flex",
+  flexDirection: "column",
+  alignItems: "center",
+  gap: "4px",
+};
+
+const labelStyle: React.CSSProperties = {
+  fontSize: "10px",
+  color: "#9ca3af",
+  textTransform: "uppercase",
+};
+
+const codeStyle: React.CSSProperties = {
+  fontSize: "11px",
+  color: "#6b7280",
+  background: "#f3f4f6",
+  padding: "2px 6px",
+  borderRadius: "4px",
+};
+
+export default function IconCard({ name }: IconCardProps) {
+  return (
+    <div style={cardStyle}>
+      <div style={rowStyle}>
+        <div style={colStyle}>
+          <sag-icon name={name}></sag-icon>
+          <span style={labelStyle}>Default</span>
+        </div>
+        <div style={colStyle}>
+          <sag-icon name={name} class="is-active"></sag-icon>
+          <span style={labelStyle}>Active</span>
+        </div>
+      </div>
+      <code style={codeStyle}>{`<sag-icon name="${name}" />`}</code>
+    </div>
+  );
+}
+
+export function IconGrid() {
+  return (
+    <div
+      style={{
+        display: "grid",
+        gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))",
+        gap: "12px",
+      }}
+    >
+      {ICON_NAMES.map((name) => (
+        <IconCard key={name} name={name} />
+      ))}
+    </div>
+  );
+}

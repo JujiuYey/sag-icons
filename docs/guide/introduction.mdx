@@ -1,0 +1,39 @@
+# Introduction
+
+**sag-icons** is a custom SVG icon library extracted from the geo-matrix-web project. It provides a collection of navigation icons with multi-tone color support.
+
+## Features
+
+- **Multi-tone color blocks** — Each icon has multiple colored sections controlled by `data-tone` attributes
+- **CSS-driven state switching** — Default gray state, colored on activation
+- **Responsive sizing** — Built-in support for sidebar collapse behavior
+- **TypeScript** — Full type definitions included
+- **Zero JavaScript runtime** — Pure SVG, no library overhead
+
+## Quick Start
+
+```bash
+npm install @sag/icons
+```
+
+Then import the CSS and use icons:
+
+```tsx
+import { WorkbenchIcon } from '@sag/icons';
+import '@sag/icons/css/svg-icon.css';
+
+// Default gray state
+<WorkbenchIcon />
+
+// Active colored state
+<WorkbenchIcon className="is-active" />
+```
+
+## Why sag-icons?
+
+In geo-matrix-web, sidebar icons needed to support:
+1. **Default state** — Gray, muted appearance
+2. **Active/hover state** — Full color
+3. **Responsive collapse** — Icons resize when sidebar collapses
+
+Existing icon libraries (Lucide, Tabler) use single-color SVG paths. sag-icons was designed specifically for this multi-tone, state-aware use case.
