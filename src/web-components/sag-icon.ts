@@ -1,3 +1,4 @@
+/// <reference types="vite/client" />
 import { getIconPaths, type IconName } from "../data";
 
 const OBSERVED_ATTRS = ["name"] as const;
