@@ -1,0 +1,55 @@
+# 安装
+
+## 包管理器
+
+选择你常用的包管理器安装：
+
+```bash
+# npm
+npm install @sag/icons
+
+# pnpm
+pnpm add @sag/icons
+
+# yarn
+yarn add @sag/icons
+```
+
+## 引入样式
+
+sag-icons 的颜色状态由 CSS 驱动，需要在项目中引入样式文件：
+
+```tsx
+import '@sag/icons/css/svg-icon.css';
+```
+
+或在全局入口文件（如 `main.tsx` / `app.tsx`）的最顶部引入。
+
+## 按需引入图标
+
+直接从 `@sag/icons` 引入需要的图标组件即可：
+
+```tsx
+import { WorkbenchIcon } from '@sag/icons';
+```
+
+## 验证安装
+
+渲染一个图标，确认一切正常：
+
+```tsx
+import { WorkbenchIcon } from '@sag/icons';
+import '@sag/icons/css/svg-icon.css';
+
+export default function App() {
+  return <WorkbenchIcon />;
+}
+```
+
+应当看到一个灰色的 Workbench 图标。
+
+## 环境要求
+
+- 现代浏览器（支持 Web Components 与 CSS 变量）
+- React 18+ / Vue 3+ / 任意支持自定义元素的框架
+- TypeScript 4.5+（可选，但推荐）

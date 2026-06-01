@@ -1,20 +1,32 @@
 ---
 pageType: home
+
 hero:
-  text: sag-icons
-  tagline: Custom SVG icon library with multi-tone color support
+  name: sag-icons
+  text: 支持多色调配色的 SVG 图标库
+  tagline: 框架无关的 Web Components 图标方案，提供完整 TypeScript 类型支持
   actions:
-    - text: Get Started
+    - theme: brand
+      text: 开始使用
       link: /guide/introduction
-      type: primary
-    - text: View Icons
+    - theme: alt
+      text: 查看图标
       link: /icons/nav
+
+features:
+  - title: 多色调配色
+    details: 每个图标通过 data-tone 属性支持多个独立色块，可在激活态下显示完整配色
+    icon: 🎨
+  - title: CSS 状态切换
+    details: 默认灰色，添加 is-active 类即可激活为彩色，无需 JavaScript 介入
+    icon: ⚡
+  - title: 响应式尺寸
+    details: 内置可折叠侧边栏支持，配合容器尺寸自动调整图标大小
+    icon: 📱
+  - title: TypeScript
+    details: 完整的类型定义与 IDE 智能提示，组件 props 开箱即用
+    icon: 📘
+  - title: 零运行时
+    details: 纯 SVG 元素与 CSS 变量驱动，无 JavaScript 包体开销
+    icon: 🚀
 ---
-
-## Features
-
-- **Multi-tone color** — Each icon supports multiple color blocks via `data-tone` attribute
-- **CSS-driven states** — Default gray, activated color via `is-active` class
-- **Responsive sizing** — Collapsible sidebar support out of the box
-- **TypeScript** — Full type support
-- **Zero runtime** — Pure SVG, no JavaScript bundle overhead

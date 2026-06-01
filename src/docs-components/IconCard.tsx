@@ -9,15 +9,15 @@ const cardStyle: React.CSSProperties = {
   display: "flex",
   flexDirection: "column",
   alignItems: "center",
-  gap: "8px",
-  padding: "16px",
+  gap: "12px",
+  padding: "20px 16px",
   border: "1px solid #e5e7eb",
   borderRadius: "8px",
 };
 
 const rowStyle: React.CSSProperties = {
   display: "flex",
-  gap: "16px",
+  gap: "20px",
   alignItems: "center",
 };
 
@@ -25,7 +25,7 @@ const colStyle: React.CSSProperties = {
   display: "flex",
   flexDirection: "column",
   alignItems: "center",
-  gap: "4px",
+  gap: "6px",
 };
 
 const labelStyle: React.CSSProperties = {
@@ -42,16 +42,21 @@ const codeStyle: React.CSSProperties = {
   borderRadius: "4px",
 };
 
+const iconStyle: React.CSSProperties = {
+  width: "2.5rem",
+  height: "2.5rem",
+};
+
 export default function IconCard({ name }: IconCardProps) {
   return (
     <div style={cardStyle}>
       <div style={rowStyle}>
         <div style={colStyle}>
-          <sag-icon name={name}></sag-icon>
+          <sag-icon name={name} style={iconStyle}></sag-icon>
           <span style={labelStyle}>Default</span>
         </div>
         <div style={colStyle}>
-          <sag-icon name={name} class="is-active"></sag-icon>
+          <sag-icon name={name} class="is-active" style={iconStyle}></sag-icon>
           <span style={labelStyle}>Active</span>
         </div>
       </div>
@@ -65,7 +70,7 @@ export function IconGrid() {
     <div
       style={{
         display: "grid",
-        gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))",
+        gridTemplateColumns: "repeat(auto-fill, minmax(180px, 1fr))",
         gap: "12px",
       }}
     >

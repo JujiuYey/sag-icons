@@ -1,39 +1,27 @@
-# Introduction
+# 介绍
 
-**sag-icons** is a custom SVG icon library extracted from the geo-matrix-web project. It provides a collection of navigation icons with multi-tone color support.
+**sag-icons** 是从 geo-matrix-web 项目中提取的自定义 SVG 图标库，提供了一套支持多色调配色的导航图标。
 
-## Features
+## 特性
 
-- **Multi-tone color blocks** — Each icon has multiple colored sections controlled by `data-tone` attributes
-- **CSS-driven state switching** — Default gray state, colored on activation
-- **Responsive sizing** — Built-in support for sidebar collapse behavior
-- **TypeScript** — Full type definitions included
-- **Zero JavaScript runtime** — Pure SVG, no library overhead
+- **多色块** — 每个图标通过 `data-tone` 属性控制多个彩色区域
+- **CSS 驱动的状态切换** — 默认灰色，激活时变为彩色
+- **响应式尺寸** — 内置侧边栏折叠支持
+- **TypeScript** — 包含完整的类型定义
+- **零 JavaScript 运行时** — 纯 SVG，无库开销
 
-## Quick Start
+## 为什么选择 sag-icons？
 
-```bash
-npm install @sag/icons
-```
+在 geo-matrix-web 中，侧边栏图标需要支持：
 
-Then import the CSS and use icons:
+1. **默认状态** — 灰色、低调的外观
+2. **激活/悬停状态** — 完整颜色
+3. **响应式折叠** — 侧边栏折叠时图标自动调整大小
 
-```tsx
-import { WorkbenchIcon } from '@sag/icons';
-import '@sag/icons/css/svg-icon.css';
+现有的图标库（Lucide、Tabler）使用单色 SVG 路径。sag-icons 专为这种多色调、状态感知的场景而设计。
 
-// Default gray state
-<WorkbenchIcon />
+## 下一步
 
-// Active colored state
-<WorkbenchIcon className="is-active" />
-```
-
-## Why sag-icons?
-
-In geo-matrix-web, sidebar icons needed to support:
-1. **Default state** — Gray, muted appearance
-2. **Active/hover state** — Full color
-3. **Responsive collapse** — Icons resize when sidebar collapses
-
-Existing icon libraries (Lucide, Tabler) use single-color SVG paths. sag-icons was designed specifically for this multi-tone, state-aware use case.
+- [安装](/guide/installation) — 把 sag-icons 引入到你的项目
+- [用法](/guide/usage) — 基础渲染与进阶用法
+- [颜色状态](/guide/color-states) — 状态切换与颜色定制
