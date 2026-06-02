@@ -23,26 +23,34 @@ sag-icons 的颜色状态由 CSS 驱动，需要在项目中引入样式文件�
 import '@sag/icons/css/svg-icon.css';
 ```
 
-或在全局入口文件（如 `main.tsx` / `app.tsx`）的最顶部引入。
+或在全局入口文件（如 `main.tsx` / `main.ts`）的最顶部引入。
 
-## 按需引入图标
+## 注册 Web Component
 
-直接从 `@sag/icons` 引入需要的图标组件即可：
+`@sag/icons` 的核心是 `<sag-icon>` 自定义元素，**只需引入主入口一次即可自动注册**：
 
 ```tsx
-import { WorkbenchIcon } from '@sag/icons';
+import '@sag/icons';
 ```
+
+之后在 JSX / 模板里直接使用：
+
+```tsx
+<sag-icon name="workbench" />
+```
+
+不需要按图标单独 import（没有 `WorkbenchIcon` 这样的导出）。
 
 ## 验证安装
 
 渲染一个图标，确认一切正常：
 
 ```tsx
-import { WorkbenchIcon } from '@sag/icons';
+import '@sag/icons';
 import '@sag/icons/css/svg-icon.css';
 
 export default function App() {
-  return <WorkbenchIcon />;
+  return <sag-icon name="workbench" />;
 }
 ```
 
@@ -52,4 +60,4 @@ export default function App() {
 
 - 现代浏览器（支持 Web Components 与 CSS 变量）
 - React 18+ / Vue 3+ / 任意支持自定义元素的框架
-- TypeScript 4.5+（可选，但推荐）
+- TypeScript 4.5+（可选，但推荐获得 `<sag-icon>` JSX 类型补全）

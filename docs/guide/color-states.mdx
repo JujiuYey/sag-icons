@@ -1,5 +1,7 @@
 # 颜色状态
 
+> sag-icons 的核心差异化：**多色调 + 状态感知**。其他图标库的多色是静态的，sag-icons 的多色由 `is-active` 类驱动。
+
 sag-icons 提供两种内置颜色状态：默认（灰色）与激活（彩色）。状态的切换完全由 CSS 类驱动，无需 JavaScript 介入。
 
 ## 状态对照
@@ -12,10 +14,10 @@ sag-icons 提供两种内置颜色状态：默认（灰色）与激活（彩色�
 ## 激活示例
 
 ```tsx
-import { WorkbenchIcon } from '@sag/icons';
+import '@sag/icons';
 import '@sag/icons/css/svg-icon.css';
 
-<WorkbenchIcon className="is-active" />
+<sag-icon name="workbench" className="is-active" />
 ```
 
 ## 色块（data-tone）

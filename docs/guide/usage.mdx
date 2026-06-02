@@ -1,77 +1,154 @@
 # 用法
 
-## 基础用法
+sag-icons 只有一个核心元素 **`<sag-icon>`**。它是一个 Web Component，React / Vue / 原生 HTML 用法几乎一致——区别只在少数属性写法。
 
-直接渲染图标组件即可：
+## React
 
 ```tsx
-import { WorkbenchIcon } from '@sag/icons';
+import '@sag/icons';
 import '@sag/icons/css/svg-icon.css';
 
-<WorkbenchIcon />
+export default function Sidebar() {
+  return (
+    <nav>
+      <sag-icon name="workbench" />
+      <sag-icon name="settings" className="is-active" />
+    </nav>
+  );
+}
 ```
 
-默认状态下图标显示为灰色（由 `--sag-icon-default` 控制）。
+要点：
+- React 用 `className`，序列化到 DOM 后是 `class="is-active"`，CSS 选择器照常生效
+- `<sag-icon>` 在 JSX 中有 TypeScript 类型补全（`name` 必须是有效图标名）
+- 无需引入任何 `*Icon` 组件——`<sag-icon>` 就是组件
 
-## 激活状态
+## Vue 3
 
-通过添加 `is-active` 类切换为彩色：
+```vue
+<script setup lang="ts">
+import '@sag/icons';
+import '@sag-icons/css/svg-icon.css';
+</script>
 
-```tsx
-<WorkbenchIcon className="is-active" />
+<template>
+  <nav>
+    <sag-icon name="workbench" />
+    <sag-icon name="settings" :class="{ 'is-active': isActive }" />
+  </nav>
+</template>
 ```
 
-## 配合 Tailwind
+要点：
+- 模板里直接用 `class`（HTML 原生属性）
+- 条件类用 Vue 的对象语法 `:class="{ 'is-active': isActive }"`
+- 如果项目用 `<script setup lang="ts">` 且开启了 TS 检查，`name` 也会被校验
 
-你可以用 Tailwind 的任意工具类来控制尺寸或颜色：
-
-```tsx
-<WorkbenchIcon className="text-blue-500" />
-```
-
-## 响应式尺寸
-
-通过父容器控制尺寸，sag-icons 会随容器自动缩放。例如在 shadcn/ui 等可折叠侧边栏中：
-
-```tsx
-<div className="group-data-[collapsible=icon]:!size-6">
-  <WorkbenchIcon />
-</div>
-```
-
-## 与路由库集成
-
-激活态由使用方控制。配合 `@tanstack/react-router` 的示例：
-
-```tsx
-import { Link } from '@tanstack/react-router';
-import { WorkbenchIcon } from '@sag/icons';
-
-<Link
-  to="/workbench"
-  activeProps={{ className: 'is-active' }}
->
-  <WorkbenchIcon />
-</Link>
-```
-
-## 非 React 框架
-
-sag-icons 的核心是 Web Components，可以直接在原生 HTML 或任意框架中使用：
+## 原生 HTML / 其他框架
 
 ```html
 <script type="module">
-  import '@sag/icons';
-  import '@sag/icons/css/svg-icon.css';
+  import 'https://esm.sh/@sag/icons';
+  import 'https://esm.sh/@sag/icons/css/svg-icon.css';
 </script>
 
 <sag-icon name="workbench"></sag-icon>
+<sag-icon name="settings" class="is-active"></sag-icon>
+```
+
+任意能输出 HTML 的环境都能用：Svelte、 Solid、Preact、Alpine.js、甚至服务端模板。
+
+## 通用：激活状态
+
+切换 `is-active` 类即可在"默认灰"和"激活彩色"之间切换，三种环境写法一致：
+
+```html
 <sag-icon name="workbench" class="is-active"></sag-icon>
+```
+
+## 通用：尺寸控制
+
+sag-icon 的默认尺寸是 `1.25rem`（20px）。通过 CSS 覆盖即可，三种环境都一样：
+
+```css
+/* 全局 */
+sag-icon { width: 1.5rem; height: 1.5rem; }
+```
+
+或在 JSX/模板里用 inline style（需 `sag-icon` 元素接受 style 属性）：
+
+```tsx
+// React
+<sag-icon name="workbench" style={{ width: '1.5rem', height: '1.5rem' }} />
+
+<!-- Vue -->
+<sag-icon name="workbench" :style="{ width: '1.5rem', height: '1.5rem' }" />
+```
+
+## 通用：与路由库集成
+
+激活态由你控制——把 `is-active` 接到路由的"激活"判断上。
+
+### React Router v6
+
+```tsx
+import { NavLink } from 'react-router-dom';
+
+<NavLink to="/workbench" className={({ isActive }) => isActive ? 'is-active' : ''}>
+  <sag-icon name="workbench" />
+</NavLink>
+```
+
+### @tanstack/react-router
+
+```tsx
+import { Link } from '@tanstack/react-router';
+
+<Link to="/workbench" activeProps={{ className: 'is-active' }}>
+  <sag-icon name="workbench" />
+</Link>
+```
+
+### Vue Router 4
+
+```vue
+<template>
+  <RouterLink
+    to="/workbench"
+    active-class="is-active"
+    custom
+    v-slot="{ navigate, isActive }"
+  >
+    <sag-icon
+      name="workbench"
+      :class="{ 'is-active': isActive }"
+      @click="navigate"
+    />
+  </RouterLink>
+</template>
+```
+
+## 通用：父容器尺寸（响应式）
+
+把尺寸控制交给父元素，sag-icon 自动填充。例如 shadcn/ui 的可折叠侧边栏：
+
+```tsx
+<div className="group-data-[collapsible=icon]:!size-6">
+  <sag-icon name="workbench" />
+</div>
+```
+
+```vue
+<div class="group-data-[collapsible=icon]:!size-6">
+  <sag-icon name="workbench" />
+</div>
 ```
 
 ## 命名约定
 
-所有图标组件均以图标名 + `Icon` 后缀导出（PascalCase）。例如：
+图标名用 **kebab-case**（多词用 `-` 分隔）：
 
-- `workbench` → `WorkbenchIcon`
-- `data-analysis` → `DataAnalysisIcon`
+- `name="workbench"` 对应数据键 `ICON_PATHS.workbench`
+- `name="customer-service"` 对应 `ICON_PATHS["customer-service"]`
+
+完整的 78 个图标名见 [图标预览](/icons/nav)。

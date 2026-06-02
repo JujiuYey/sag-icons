@@ -3,8 +3,8 @@ pageType: home
 
 hero:
   name: sag-icons
-  text: 支持多色调配色的 SVG 图标库
-  tagline: 框架无关的 Web Components 图标方案，提供完整 TypeScript 类型支持
+  text: 为多色态 UI 而生的图标库
+  tagline: 状态感知的多色调 SVG 图标，CSS 变量驱动，Web Components 跨框架
   actions:
     - theme: brand
       text: 开始使用
@@ -30,3 +30,16 @@ features:
     details: 纯 SVG 元素与 CSS 变量驱动，无 JavaScript 包体开销
     icon: 🚀
 ---
+
+## 为什么选择 sag-icons？
+
+我们不是另一个通用图标库。Lucide、IconPark 面向"任意场景"，我们面向"**多色 + 状态**"——侧边栏导航、Tab 栏、激活态指示器等。
+
+我们做得有意的差异化，恰好是通用库不擅长的：
+
+- **状态感知的多色调** — `is-active` 类切换颜色，CSS 自动接管。IconPark 的多色是静态的，需要自己加状态管理。
+- **CSS 变量驱动** — 6 个变量换肤（`--sag-icon-blue/cyan/green/amber/white/default`），不需要 props 层层传色。
+- **一个 Web Component 跨所有框架** — 不需要 `react-lucide` / `vue-lucide` 多包维护成本。
+- **包体积小且结构简单** — 78 个图标 33KB 整包（gzip 6.75KB），按需 import 也支持。
+
+我们不追求 1000+ 图标数量，我们追求"**为正确的场景做对的事**"。

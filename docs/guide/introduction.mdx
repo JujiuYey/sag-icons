@@ -1,6 +1,6 @@
 # 介绍
 
-**sag-icons** 是从 geo-matrix-web 项目中提取的自定义 SVG 图标库，提供了一套支持多色调配色的导航图标。
+**sag-icons** 是从 geo-matrix-web 项目中提取并独立演化的 SVG 图标库，专门为"**多色 + 状态感知**"UI 场景设计——侧边栏导航、Tab 栏、激活态指示器。
 
 ## 特性
 
@@ -12,13 +12,49 @@
 
 ## 为什么选择 sag-icons？
 
-在 geo-matrix-web 中，侧边栏图标需要支持：
+通用图标库（Lucide、IconPark、Tabler）面向"任意场景"。我们面向"**多色 + 状态**"——做有意的差异化，恰好是通用库不擅长的：
 
-1. **默认状态** — 灰色、低调的外观
-2. **激活/悬停状态** — 完整颜色
-3. **响应式折叠** — 侧边栏折叠时图标自动调整大小
+### 状态感知的多色调
 
-现有的图标库（Lucide、Tabler）使用单色 SVG 路径。sag-icons 专为这种多色调、状态感知的场景而设计。
+`<sag-icon>` 的多色由 `is-active` 类驱动激活态。IconPark 的多色是静态的，需要你额外写状态管理：
+
+```html
+<!-- sag-icons: 加一个类就完事 -->
+<sag-icon name="workbench" class="is-active"></sag-icon>
+```
+
+### CSS 变量驱动
+
+```css
+:root {
+  --sag-icon-blue: #3b82f6;
+  --sag-icon-default: #9ca3af;
+}
+```
+
+6 个变量就能换肤，不需要 props 层层传色。
+
+### 一个 Web Component 跨所有框架
+
+不需要 `react-lucide` / `vue-lucide` / `svelte-lucide` 多包维护。一个 `<sag-icon>` 标签，React、Vue、Svelte、原生 HTML 都能用。
+
+### 包体积小且结构简单
+
+78 个图标整包 33KB（gzip 6.75KB）。需要按需 import 也能：
+
+```ts
+import { workbench } from "@sag/icons/data/workbench";
+```
+
+### 我们的取舍
+
+| 我们放弃 | 我们得到 |
+|---------|---------|
+| 1500+ 图标数量 | 风格聚焦、视觉一致 |
+| 4 主题切换（IconPark） | 多色调的深度 |
+| 按框架分包的"最佳实践" | 零学习成本 |
+
+如果你的场景是"侧边栏导航 / Tab 栏 / 激活态指示器"，sag-icons 是为此而生的。
 
 ## 下一步
 
