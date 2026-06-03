@@ -1,8 +1,8 @@
 /**
- * @sag/icons
+ * @jujiuyey/sag-icons
  *
  * 跨框架 SVG 图标库(Web Components 实现)。
- * 用法: `import "@sag/icons"` 即可,无需 import 任何组件。
+ * 用法: `import "@jujiuyey/sag-icons"` 即可,无需 import 任何组件。
  */
 import { svgIconCss } from "./css/svg-icon";
 import { register } from "./web-components/register";

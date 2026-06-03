@@ -6,7 +6,7 @@
  *
  * 引入方式(任选其一):
  *   - tsconfig.json 的 compilerOptions.types 里加 "sag-icons/jsx"
- *   - 或在业务代码里 `import type {} from "@sag/icons/jsx"`
+ *   - 或在业务代码里 `import type {} from "@jujiuyey/sag-icons/jsx"`
  *
  * 注意:这只是类型声明,运行时不会注册元素。
  */

@@ -4,7 +4,7 @@ import {
   type CategoryKey,
   type IconName,
 } from "../../src/data";
-import "@sag/icons";
+import "@jujiuyey/sag-icons";
 
 interface IconCardProps {
   name: IconName;

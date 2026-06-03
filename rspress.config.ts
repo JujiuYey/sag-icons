@@ -56,6 +56,7 @@ const ICONS = {
 
 export default defineConfig({
   root: "docs",
+  base: "/sag-icons/",
   title: "sag-icons",
   description: "支持多色调配色的 SVG 图标库",
   globalStyles: path.join(__dirname, "src/css/svg-icon.css"),

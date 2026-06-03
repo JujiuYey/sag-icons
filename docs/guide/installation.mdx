@@ -6,13 +6,13 @@
 
 ```bash
 # npm
-npm install @sag/icons
+npm install @jujiuyey/sag-icons
 
 # pnpm
-pnpm add @sag/icons
+pnpm add @jujiuyey/sag-icons
 
 # yarn
-yarn add @sag/icons
+yarn add @jujiuyey/sag-icons
 ```
 
 ## 引入样式
@@ -20,17 +20,17 @@ yarn add @sag/icons
 sag-icons 的颜色状态由 CSS 驱动，需要在项目中引入样式文件：
 
 ```tsx
-import '@sag/icons/css/svg-icon.css';
+import '@jujiuyey/sag-icons/css/svg-icon.css';
 ```
 
 或在全局入口文件（如 `main.tsx` / `main.ts`）的最顶部引入。
 
 ## 注册 Web Component
 
-`@sag/icons` 的核心是 `<sag-icon>` 自定义元素，**只需引入主入口一次即可自动注册**：
+`@jujiuyey/sag-icons` 的核心是 `<sag-icon>` 自定义元素，**只需引入主入口一次即可自动注册**：
 
 ```tsx
-import '@sag/icons';
+import '@jujiuyey/sag-icons';
 ```
 
 之后在 JSX / 模板里直接使用：
@@ -46,8 +46,8 @@ import '@sag/icons';
 渲染一个图标，确认一切正常：
 
 ```tsx
-import '@sag/icons';
-import '@sag/icons/css/svg-icon.css';
+import '@jujiuyey/sag-icons';
+import '@jujiuyey/sag-icons/css/svg-icon.css';
 
 export default function App() {
   return <sag-icon name="workbench" />;

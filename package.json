@@ -1,5 +1,5 @@
 {
-  "name": "@sag/icons",
+  "name": "@jujiuyey/sag-icons",
   "version": "0.0.1",
   "description": "Framework-agnostic SVG icon library with multi-tone color support (Web Components)",
   "type": "module",
