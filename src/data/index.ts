@@ -1,81 +1,81 @@
-import { brand } from "./brand";
-import { content } from "./content";
-import { customerService } from "./customer-service";
-import { docProgress } from "./doc-progress";
-import { institution } from "./institution";
-import { modelConfig } from "./model-config";
-import { monitor } from "./monitor";
-import { primer } from "./primer";
-import { promptTemplate } from "./prompt-template";
-import { publishPlatform } from "./publish-platform";
-import { publishRecord } from "./publish-record";
-import { searchEngine } from "./search-engine";
-import { settings } from "./settings";
-import { sparklineUser } from "./sparkline-user";
-import { userManage } from "./user-manage";
-import { workbench } from "./workbench";
-import { home } from "./home";
-import { user } from "./user";
-import { users } from "./users";
-import { mail } from "./mail";
-import { message } from "./message";
-import { calendar } from "./calendar";
-import { clock } from "./clock";
-import { bell } from "./bell";
-import { file } from "./file";
-import { folder } from "./folder";
-import { image } from "./image";
-import { download } from "./download";
-import { upload } from "./upload";
-import { edit } from "./edit";
-import { trash } from "./trash";
-import { copy } from "./copy";
-import { save } from "./save";
-import { plus } from "./plus";
-import { check } from "./check";
-import { close } from "./close";
-import { eye } from "./eye";
-import { heart } from "./heart";
-import { star } from "./star";
-import { share } from "./share";
-import { link } from "./link";
-import { bookmark } from "./bookmark";
-import { chevronRight } from "./chevron-right";
-import { chevronDown } from "./chevron-down";
-import { menu } from "./menu";
-import { grid } from "./grid";
-import { alert } from "./alert";
-import { info } from "./info";
-import { help } from "./help";
-import { loader } from "./loader";
-import { success } from "./success";
-import { error } from "./error";
-import { notification } from "./notification";
-import { lock } from "./lock";
-import { music } from "./music";
-import { video } from "./video";
-import { mic } from "./mic";
-import { micOff } from "./mic-off";
-import { camera } from "./camera";
-import { play } from "./play";
-import { pause } from "./pause";
-import { skipForward } from "./skip-forward";
-import { skipBack } from "./skip-back";
-import { stop } from "./stop";
-import { volume } from "./volume";
-import { volumeOff } from "./volume-off";
-import { laptop } from "./laptop";
-import { mobile } from "./mobile";
-import { tablet } from "./tablet";
-import { screen } from "./screen";
-import { printer } from "./printer";
-import { mouse } from "./mouse";
-import { keyboard } from "./keyboard";
-import { hardDrive } from "./hard-drive";
-import { server } from "./server";
-import { battery } from "./battery";
-import { wifi } from "./wifi";
-import { bluetooth } from "./bluetooth";
+import { brand } from "./icons/nav/brand";
+import { content } from "./icons/nav/content";
+import { customerService } from "./icons/nav/customer-service";
+import { docProgress } from "./icons/nav/doc-progress";
+import { institution } from "./icons/nav/institution";
+import { modelConfig } from "./icons/nav/model-config";
+import { monitor } from "./icons/nav/monitor";
+import { primer } from "./icons/nav/primer";
+import { promptTemplate } from "./icons/nav/prompt-template";
+import { publishPlatform } from "./icons/nav/publish-platform";
+import { publishRecord } from "./icons/nav/publish-record";
+import { searchEngine } from "./icons/nav/search-engine";
+import { settings } from "./icons/nav/settings";
+import { sparklineUser } from "./icons/nav/sparkline-user";
+import { userManage } from "./icons/nav/user-manage";
+import { workbench } from "./icons/nav/workbench";
+import { home } from "./icons/ui/home";
+import { user } from "./icons/ui/user";
+import { users } from "./icons/ui/users";
+import { mail } from "./icons/ui/mail";
+import { message } from "./icons/ui/message";
+import { calendar } from "./icons/ui/calendar";
+import { clock } from "./icons/ui/clock";
+import { bell } from "./icons/ui/bell";
+import { menu } from "./icons/ui/menu";
+import { grid } from "./icons/ui/grid";
+import { file } from "./icons/files/file";
+import { folder } from "./icons/files/folder";
+import { image } from "./icons/files/image";
+import { download } from "./icons/files/download";
+import { upload } from "./icons/files/upload";
+import { save } from "./icons/files/save";
+import { copy } from "./icons/files/copy";
+import { edit } from "./icons/actions/edit";
+import { trash } from "./icons/actions/trash";
+import { plus } from "./icons/actions/plus";
+import { check } from "./icons/actions/check";
+import { close } from "./icons/actions/close";
+import { share } from "./icons/actions/share";
+import { link } from "./icons/actions/link";
+import { bookmark } from "./icons/actions/bookmark";
+import { chevronRight } from "./icons/actions/chevron-right";
+import { chevronDown } from "./icons/actions/chevron-down";
+import { eye } from "./icons/media/eye";
+import { heart } from "./icons/media/heart";
+import { star } from "./icons/media/star";
+import { music } from "./icons/media/music";
+import { video } from "./icons/media/video";
+import { mic } from "./icons/media/mic";
+import { micOff } from "./icons/media/mic-off";
+import { camera } from "./icons/media/camera";
+import { play } from "./icons/media/play";
+import { pause } from "./icons/media/pause";
+import { skipForward } from "./icons/media/skip-forward";
+import { skipBack } from "./icons/media/skip-back";
+import { stop } from "./icons/media/stop";
+import { volume } from "./icons/media/volume";
+import { volumeOff } from "./icons/media/volume-off";
+import { laptop } from "./icons/devices/laptop";
+import { mobile } from "./icons/devices/mobile";
+import { tablet } from "./icons/devices/tablet";
+import { screen } from "./icons/devices/screen";
+import { printer } from "./icons/devices/printer";
+import { mouse } from "./icons/devices/mouse";
+import { keyboard } from "./icons/devices/keyboard";
+import { hardDrive } from "./icons/devices/hard-drive";
+import { server } from "./icons/devices/server";
+import { battery } from "./icons/devices/battery";
+import { wifi } from "./icons/devices/wifi";
+import { bluetooth } from "./icons/devices/bluetooth";
+import { alert } from "./icons/status/alert";
+import { info } from "./icons/status/info";
+import { help } from "./icons/status/help";
+import { loader } from "./icons/status/loader";
+import { success } from "./icons/status/success";
+import { error } from "./icons/status/error";
+import { notification } from "./icons/status/notification";
+import { lock } from "./icons/status/lock";
 
 /**
  * 全部图标的 inner SVG 内容。键名即 `<sag-icon name="..." />` 接受的合法值。
@@ -106,6 +106,8 @@ export const ICON_PATHS = {
   calendar,
   clock,
   bell,
+  menu,
+  grid,
   file,
   folder,
   image,
@@ -126,8 +128,6 @@ export const ICON_PATHS = {
   bookmark,
   "chevron-right": chevronRight,
   "chevron-down": chevronDown,
-  menu,
-  grid,
   alert,
   info,
   help,
