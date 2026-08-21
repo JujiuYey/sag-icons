@@ -102,3 +102,14 @@ sag-icon.is-active [data-tone="white"] {
 .docs-svg-icon.is-active [data-tone="white"] {
   color: var(--sag-icon-white);
 }
+
+/* 文档站：色块 swatch（用于 color-states.mdx 等表格里展示真实颜色） */
+.docs-color-swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-right: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
