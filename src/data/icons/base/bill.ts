@@ -1,0 +1,2 @@
+export const bill = `<path data-tone="blue" d="M5 4C5 2.9 6.1 2 7 2H17C18.1 2 19 2.9 19 4V22L15.5 19.5L12 22L8.5 19.5L5 22V4Z" fill="currentColor" />
+<path data-tone="white" d="M9 7h6M9 11h6M9 15h6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" />`;

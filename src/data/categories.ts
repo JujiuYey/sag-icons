@@ -1,13 +1,36 @@
 import { type IconName } from "./index";
 
 /**
- * 图标按 8 大类分组,供侧边栏 / 预览页分类展示。
+ * 图标按 9 大类分组,供侧边栏 / 预览页分类展示。
  *
  * 与 docs/icons/*.mdx 页面一一对应,新增图标时请同步更新对应分类。
  */
 export const ICON_CATEGORIES = {
+  /** 基础 - 最常用、最基础的图标 */
+  base: [
+    "home",
+    "grid",
+    "bill",
+    "config",
+    "bookmark",
+    "bookmark-one",
+    "inbox",
+    "book",
+  ],
+  /** 基础界面 - 通用 UI 控件 */
+  ui: [
+    "user",
+    "users",
+    "mail",
+    "message",
+    "calendar",
+    "clock",
+    "bell",
+    "menu",
+  ],
   /** 导航业务图标 - 来自 geo-matrix-web 侧边栏 */
   nav: [
+    "workbench",
     "brand",
     "content",
     "customer-service",
@@ -23,20 +46,6 @@ export const ICON_CATEGORIES = {
     "settings",
     "sparkline-user",
     "user-manage",
-    "workbench",
-  ],
-  /** 基础界面 - 通用 UI 控件 */
-  ui: [
-    "home",
-    "user",
-    "users",
-    "mail",
-    "message",
-    "calendar",
-    "clock",
-    "bell",
-    "menu",
-    "grid",
   ],
   /** 文件与媒体操作 */
   files: [
@@ -52,12 +61,12 @@ export const ICON_CATEGORIES = {
   actions: [
     "edit",
     "trash",
+    "cancel",
     "plus",
     "check",
     "close",
     "share",
     "link",
-    "bookmark",
     "chevron-right",
     "chevron-down",
   ],
@@ -78,6 +87,7 @@ export const ICON_CATEGORIES = {
     "stop",
     "volume",
     "volume-off",
+    "equalizer",
   ],
   /** 设备 - 硬件与连接 */
   devices: [

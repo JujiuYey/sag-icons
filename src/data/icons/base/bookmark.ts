@@ -1,0 +1,1 @@
+export const bookmark = `<path data-tone="blue" d="M6 3h12v18l-6-4-6 4V3Z" fill="currentColor" />`;

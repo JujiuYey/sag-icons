@@ -9,6 +9,26 @@ import { type IconName } from "./index";
  *   - 不写 "图标"/"icon" 这类冗余后缀
  */
 export const ICON_LABELS_ZH = {
+  // base - 基础图标
+  home: "首页",
+  grid: "网格",
+  bill: "账单",
+  config: "配置",
+  bookmark: "书签",
+  "bookmark-one": "书签(横线)",
+  inbox: "收件箱",
+  book: "书本",
+
+  // ui - 基础界面
+  user: "用户",
+  users: "用户组",
+  mail: "邮件",
+  message: "消息",
+  calendar: "日历",
+  clock: "时钟",
+  bell: "铃铛",
+  menu: "菜单",
+
   // nav - 导航业务
   brand: "品牌",
   content: "内容",
@@ -27,18 +47,6 @@ export const ICON_LABELS_ZH = {
   "user-manage": "用户管理",
   workbench: "工作台",
 
-  // ui - 基础界面
-  home: "首页",
-  user: "用户",
-  users: "用户组",
-  mail: "邮件",
-  message: "消息",
-  calendar: "日历",
-  clock: "时钟",
-  bell: "铃铛",
-  menu: "菜单",
-  grid: "网格",
-
   // files - 文件与媒体操作
   file: "文件",
   folder: "文件夹",
@@ -51,12 +59,12 @@ export const ICON_LABELS_ZH = {
   // actions - 编辑与通用操作
   edit: "编辑",
   trash: "删除",
+  cancel: "取消",
   plus: "新增",
   check: "勾选",
   close: "关闭",
   share: "分享",
   link: "链接",
-  bookmark: "书签",
   "chevron-right": "右箭头",
   "chevron-down": "下箭头",
 
@@ -76,6 +84,7 @@ export const ICON_LABELS_ZH = {
   stop: "停止",
   volume: "音量",
   "volume-off": "静音",
+  equalizer: "均衡器",
 
   // devices - 设备与连接
   laptop: "笔记本",

@@ -14,7 +14,14 @@ import { settings } from "./icons/nav/settings";
 import { sparklineUser } from "./icons/nav/sparkline-user";
 import { userManage } from "./icons/nav/user-manage";
 import { workbench } from "./icons/nav/workbench";
-import { home } from "./icons/ui/home";
+import { home } from "./icons/base/home";
+import { grid } from "./icons/base/grid";
+import { bill } from "./icons/base/bill";
+import { config } from "./icons/base/config";
+import { bookmark } from "./icons/base/bookmark";
+import { bookmarkOne } from "./icons/base/bookmark-one";
+import { inbox } from "./icons/base/inbox";
+import { book } from "./icons/base/book";
 import { user } from "./icons/ui/user";
 import { users } from "./icons/ui/users";
 import { mail } from "./icons/ui/mail";
@@ -23,7 +30,6 @@ import { calendar } from "./icons/ui/calendar";
 import { clock } from "./icons/ui/clock";
 import { bell } from "./icons/ui/bell";
 import { menu } from "./icons/ui/menu";
-import { grid } from "./icons/ui/grid";
 import { file } from "./icons/files/file";
 import { folder } from "./icons/files/folder";
 import { image } from "./icons/files/image";
@@ -33,12 +39,12 @@ import { save } from "./icons/files/save";
 import { copy } from "./icons/files/copy";
 import { edit } from "./icons/actions/edit";
 import { trash } from "./icons/actions/trash";
+import { cancel } from "./icons/actions/cancel";
 import { plus } from "./icons/actions/plus";
 import { check } from "./icons/actions/check";
 import { close } from "./icons/actions/close";
 import { share } from "./icons/actions/share";
 import { link } from "./icons/actions/link";
-import { bookmark } from "./icons/actions/bookmark";
 import { chevronRight } from "./icons/actions/chevron-right";
 import { chevronDown } from "./icons/actions/chevron-down";
 import { eye } from "./icons/media/eye";
@@ -56,6 +62,7 @@ import { skipBack } from "./icons/media/skip-back";
 import { stop } from "./icons/media/stop";
 import { volume } from "./icons/media/volume";
 import { volumeOff } from "./icons/media/volume-off";
+import { equalizer } from "./icons/media/equalizer";
 import { laptop } from "./icons/devices/laptop";
 import { mobile } from "./icons/devices/mobile";
 import { tablet } from "./icons/devices/tablet";
@@ -108,6 +115,12 @@ export const ICON_PATHS = {
   bell,
   menu,
   grid,
+  bill,
+  config,
+  bookmark,
+  "bookmark-one": bookmarkOne,
+  inbox,
+  book,
   file,
   folder,
   image,
@@ -115,6 +128,7 @@ export const ICON_PATHS = {
   upload,
   edit,
   trash,
+  cancel,
   copy,
   save,
   plus,
@@ -125,7 +139,6 @@ export const ICON_PATHS = {
   star,
   share,
   link,
-  bookmark,
   "chevron-right": chevronRight,
   "chevron-down": chevronDown,
   alert,
@@ -148,6 +161,7 @@ export const ICON_PATHS = {
   stop,
   volume,
   "volume-off": volumeOff,
+  equalizer,
   laptop,
   mobile,
   tablet,

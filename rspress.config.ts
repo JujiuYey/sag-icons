@@ -6,6 +6,11 @@ const icon = (paths: string) =>
   `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${paths}</svg>`;
 
 const ICONS = {
+  base: icon(
+    `<rect x="3" y="3" width="8" height="8" rx="1.5" />
+     <rect x="13" y="3" width="8" height="8" rx="1.5" />
+     <rect x="3" y="13" width="8" height="8" rx="1.5" />`,
+  ),
   book: icon(
     `<path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v18H6.5A2.5 2.5 0 0 0 4 22.5v-18Z" />
      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />`,
@@ -84,8 +89,9 @@ export default defineConfig({
         {
           text: "图标",
           items: [
-            { text: "导航", link: "/icons/nav", tag: ICONS.nav },
+            { text: "基础", link: "/icons/base", tag: ICONS.base },
             { text: "基础界面", link: "/icons/ui", tag: ICONS.ui },
+            { text: "导航", link: "/icons/nav", tag: ICONS.nav },
             { text: "文件", link: "/icons/files", tag: ICONS.files },
             { text: "编辑操作", link: "/icons/actions", tag: ICONS.actions },
             { text: "媒体", link: "/icons/media", tag: ICONS.media },

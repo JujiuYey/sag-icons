@@ -1,0 +1,2 @@
+export const book = `<path data-tone="blue" d="M7 22V5H20V22L13.5 18.864L7 22Z" fill="currentColor" />
+<path data-tone="cyan" d="M17 5V2H4V19L7 17.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" fill="none" />`;

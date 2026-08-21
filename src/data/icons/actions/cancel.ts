@@ -1,0 +1,2 @@
+export const cancel = `<path data-tone="blue" d="M7 5.5 2 12 7 18.5H22V5.5H7Z" fill="currentColor" />
+<path d="M10.5 9.5 15.5 14.5M15.5 9.5 10.5 14.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />`;
