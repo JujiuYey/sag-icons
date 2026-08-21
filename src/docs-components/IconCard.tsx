@@ -45,6 +45,27 @@ const iconWrapStyle: React.CSSProperties = {
   marginBottom: "2px",
 };
 
+const iconRowStyle: React.CSSProperties = {
+  display: "flex",
+  alignItems: "flex-end",
+  justifyContent: "center",
+  gap: "14px",
+  marginBottom: "4px",
+};
+
+const iconItemStyle: React.CSSProperties = {
+  display: "flex",
+  flexDirection: "column",
+  alignItems: "center",
+  gap: "4px",
+};
+
+const iconLabelStyle: React.CSSProperties = {
+  fontSize: "10px",
+  color: "#9ca3af",
+  letterSpacing: "0.04em",
+};
+
 const iconStyle: React.CSSProperties = {
   width: "32px",
   height: "32px",
@@ -69,22 +90,26 @@ const enNameStyle: React.CSSProperties = {
 const codeStyle: React.CSSProperties = {
   marginTop: "4px",
   fontSize: "10.5px",
+  lineHeight: 1.4,
   color: "#6b7280",
   background: "#f3f4f6",
   padding: "3px 8px",
   borderRadius: "4px",
   fontFamily:
     "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace",
-  maxWidth: "100%",
+  width: "100%",
+  textAlign: "center",
+  display: "-webkit-box",
+  WebkitLineClamp: 2,
+  WebkitBoxOrient: "vertical",
   overflow: "hidden",
-  textOverflow: "ellipsis",
-  whiteSpace: "nowrap",
+  overflowWrap: "anywhere",
 };
 
 const hintStyle: React.CSSProperties = {
   position: "absolute",
   top: "8px",
-  right: "8px",
+  left: "8px",
   fontSize: "10px",
   color: "#9ca3af",
   opacity: 0,
@@ -94,16 +119,16 @@ const hintStyle: React.CSSProperties = {
 
 const toastStyle: React.CSSProperties = {
   position: "absolute",
-  inset: 0,
-  display: "flex",
+  top: "8px",
+  right: "8px",
+  display: "inline-flex",
   alignItems: "center",
-  justifyContent: "center",
-  background: "rgba(59, 130, 246, 0.92)",
-  color: "#ffffff",
-  borderRadius: "10px",
-  fontSize: "13px",
+  gap: "4px",
+  fontSize: "11px",
   fontWeight: 500,
+  color: "#22c55e",
   pointerEvents: "none",
+  whiteSpace: "nowrap",
   animation: "iconCardFadeIn 160ms ease",
 };
 
@@ -150,15 +175,33 @@ export default function IconCard({ name }: IconCardProps) {
       style={{ ...cardStyle, ...(hover ? cardHoverStyle : {}) }}
       aria-label={`复制 ${label} 图标代码`}
     >
-      <div style={iconWrapStyle}>
-        <svg
-          className="docs-svg-icon is-active"
-          viewBox="0 0 24 24"
-          fill="none"
-          aria-hidden="true"
-          style={iconStyle}
-          dangerouslySetInnerHTML={{ __html: paths }}
-        />
+      <div style={iconRowStyle}>
+        <div style={iconItemStyle}>
+          <div style={iconWrapStyle}>
+            <svg
+              className="docs-svg-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+              style={iconStyle}
+              dangerouslySetInnerHTML={{ __html: paths }}
+            />
+          </div>
+          <span style={iconLabelStyle}>默认</span>
+        </div>
+        <div style={iconItemStyle}>
+          <div style={iconWrapStyle}>
+            <svg
+              className="docs-svg-icon is-active"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+              style={iconStyle}
+              dangerouslySetInnerHTML={{ __html: paths }}
+            />
+          </div>
+          <span style={iconLabelStyle}>激活</span>
+        </div>
       </div>
       <div style={nameStyle}>{label}</div>
       <div style={enNameStyle}>{name}</div>
@@ -166,7 +209,24 @@ export default function IconCard({ name }: IconCardProps) {
       <span style={{ ...hintStyle, opacity: hover && !copied ? 1 : 0 }}>
         点击复制
       </span>
-      {copied && <div style={toastStyle}>已复制 ✓</div>}
+      {copied && (
+        <span style={toastStyle}>
+          <svg
+            width="12"
+            height="12"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="3"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <polyline points="5 12 10 17 19 7" />
+          </svg>
+          已复制
+        </span>
+      )}
     </div>
   );
 }
@@ -186,7 +246,7 @@ export function IconGrid({ category }: { category?: CategoryKey } = {}) {
       <div
         style={{
           display: "grid",
-          gridTemplateColumns: "repeat(auto-fill, minmax(170px, 1fr))",
+          gridTemplateColumns: "repeat(auto-fill, minmax(200px, 1fr))",
           gap: "16px",
         }}
       >
