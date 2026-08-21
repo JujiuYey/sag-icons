@@ -1,4 +1,5 @@
 import { defineConfig } from "rspress/config";
+import { pluginShiki } from "@rspress/plugin-shiki";
 import path from "path";
 
 const icon = (paths: string) =>
@@ -60,8 +61,8 @@ export default defineConfig({
   title: "sag-icons",
   description: "支持多色调配色的 SVG 图标库",
   globalStyles: path.join(__dirname, "src/css/svg-icon.css"),
+  logo: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='4' fill='%233b82f6'/><rect x='3' y='3' width='7' height='7' rx='1' fill='white'/><rect x='14' y='3' width='7' height='7' rx='1' fill='white' opacity='0.7'/><rect x='3' y='14' width='7' height='7' rx='1' fill='white' opacity='0.7'/></svg>",
   themeConfig: {
-    logo: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='4' fill='%233b82f6'/><rect x='3' y='3' width='7' height='7' rx='1' fill='white'/><rect x='14' y='3' width='7' height='7' rx='1' fill='white' opacity='0.7'/><rect x='3' y='14' width='7' height='7' rx='1' fill='white' opacity='0.7'/></svg>",
     nav: [
       { text: "指南", link: "/guide/introduction" },
       { text: "图标", link: "/icons/nav" },
@@ -102,10 +103,10 @@ export default defineConfig({
       },
     ],
   },
-  markdown: {
-    theme: {
-      light: "github-light",
-      dark: "github-dark",
-    },
-  },
+  plugins: [
+    pluginShiki({
+      theme: "github-light",
+      langs: ["tsx", "ts", "jsx", "js", "vue", "html", "css", "json", "bash", "md", "mdx"],
+    }),
+  ],
 });

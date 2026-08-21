@@ -23,11 +23,11 @@
   },
   "devDependencies": {
     "@rspress/plugin-shiki": "^1.47.1",
-    "@types/react": "^18.3.0",
-    "@types/react-dom": "^18.3.0",
-    "rspress": "^1.47.1",
-    "typescript": "^5.9.0",
-    "vite": "^6.0.0"
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "rspress": "^1.47.2",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.3"
   },
   "keywords": [
     "icon",

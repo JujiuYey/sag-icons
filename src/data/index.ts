@@ -171,3 +171,4 @@ export function getIconPaths(name: string): string | undefined {
 }
 
 export { ICON_CATEGORIES, type CategoryKey } from "./categories";
+export { ICON_LABELS_ZH, getIconLabel } from "./labels";
