@@ -71,6 +71,7 @@ export default defineConfig({
     nav: [
       { text: "指南", link: "/guide/introduction" },
       { text: "图标", link: "/icons/nav" },
+      { text: "教程", link: "/tutorial/01-intro" },
     ],
     sidebar: {
       "/guide/": [
@@ -97,6 +98,23 @@ export default defineConfig({
             { text: "媒体", link: "/icons/media", tag: ICONS.media },
             { text: "设备", link: "/icons/devices", tag: ICONS.devices },
             { text: "状态反馈", link: "/icons/status", tag: ICONS.status },
+          ],
+        },
+      ],
+      "/tutorial/": [
+        {
+          text: "教程",
+          tag: ICONS.code,
+          items: [
+            { text: "开篇", link: "/tutorial/01-intro", tag: ICONS.home },
+            { text: "图标设计·Figma", link: "/tutorial/02-icon-design-figma", tag: ICONS.palette },
+            { text: "图标设计·Path", link: "/tutorial/03-icon-design-path", tag: ICONS.code },
+            { text: "包工程基础", link: "/tutorial/04-package-basics", tag: ICONS.base },
+            { text: "Web Component 核心", link: "/tutorial/05-web-component", tag: ICONS.actions },
+            { text: "CSS 多色调系统", link: "/tutorial/06-css-system", tag: ICONS.ui },
+            { text: "类型系统", link: "/tutorial/07-types", tag: ICONS.files },
+            { text: "构建与发布", link: "/tutorial/08-build-publish", tag: ICONS.download },
+            { text: "发布后迭代", link: "/tutorial/09-iteration", tag: ICONS.devices },
           ],
         },
       ],
