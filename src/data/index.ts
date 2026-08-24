@@ -20,8 +20,11 @@ import { bill } from "./icons/base/bill";
 import { config } from "./icons/base/config";
 import { bookmark } from "./icons/base/bookmark";
 import { bookmarkOne } from "./icons/base/bookmark-one";
-import { inbox } from "./icons/base/inbox";
 import { book } from "./icons/base/book";
+import { inbox } from "./icons/base/inbox";
+import { moreApp } from "./icons/base/more-app";
+import { rss } from "./icons/base/rss";
+import { moreTwo } from "./icons/base/more-two";
 import { user } from "./icons/ui/user";
 import { users } from "./icons/ui/users";
 import { mail } from "./icons/ui/mail";
@@ -35,7 +38,10 @@ import { folder } from "./icons/files/folder";
 import { image } from "./icons/files/image";
 import { download } from "./icons/files/download";
 import { upload } from "./icons/files/upload";
-import { save } from "./icons/files/save";
+import { save } from "./icons/base/save";
+import { saveOne } from "./icons/base/save-one";
+import { search } from "./icons/base/search";
+import { setting } from "./icons/base/setting";
 import { copy } from "./icons/files/copy";
 import { edit } from "./icons/actions/edit";
 import { trash } from "./icons/actions/trash";
@@ -106,6 +112,16 @@ export const ICON_PATHS = {
   "user-manage": userManage,
   workbench,
   home,
+  grid,
+  bill,
+  config,
+  bookmark,
+  "bookmark-one": bookmarkOne,
+  book,
+  inbox,
+  "more-app": moreApp,
+  rss,
+  "more-two": moreTwo,
   user,
   users,
   mail,
@@ -114,13 +130,6 @@ export const ICON_PATHS = {
   clock,
   bell,
   menu,
-  grid,
-  bill,
-  config,
-  bookmark,
-  "bookmark-one": bookmarkOne,
-  inbox,
-  book,
   file,
   folder,
   image,
@@ -131,6 +140,9 @@ export const ICON_PATHS = {
   cancel,
   copy,
   save,
+  "save-one": saveOne,
+  search,
+  setting,
   plus,
   check,
   close,

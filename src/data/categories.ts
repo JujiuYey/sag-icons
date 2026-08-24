@@ -7,7 +7,7 @@ import { type IconName } from "./index";
  */
 export const ICON_CATEGORIES = {
   /** 基础 - 最常用、最基础的图标 */
-  base: [
+base: [
     "home",
     "grid",
     "bill",
@@ -16,6 +16,13 @@ export const ICON_CATEGORIES = {
     "bookmark-one",
     "inbox",
     "book",
+    "more-app",
+    "rss",
+    "more-two",
+    "save",
+    "save-one",
+    "search",
+    "setting",
   ],
   /** 基础界面 - 通用 UI 控件 */
   ui: [
@@ -54,7 +61,6 @@ export const ICON_CATEGORIES = {
     "image",
     "download",
     "upload",
-    "save",
     "copy",
   ],
   /** 编辑与通用操作 */

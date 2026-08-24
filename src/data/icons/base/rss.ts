@@ -1,0 +1,3 @@
+export const rss = `<path data-tone="blue" d="M4 22L4 3C4 2.44772 4.44772 2 5 2H19C19.5523 2 20 2.44772 20 3V22L12 17.864 4 22Z" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M12 7V13" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M9 10H15" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />`;

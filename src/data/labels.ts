@@ -15,9 +15,12 @@ export const ICON_LABELS_ZH = {
   bill: "账单",
   config: "配置",
   bookmark: "书签",
-  "bookmark-one": "书签(横线)",
-  inbox: "收件箱",
+  "bookmark-one": "书签",
   book: "书本",
+  inbox: "收件箱",
+  "more-app": "更多应用",
+  rss: "RSS",
+  "more-two": "更多(圆)",
 
   // ui - 基础界面
   user: "用户",
@@ -54,6 +57,9 @@ export const ICON_LABELS_ZH = {
   download: "下载",
   upload: "上传",
   save: "保存",
+  "save-one": "保存(一)",
+  search: "搜索",
+  setting: "齿轮",
   copy: "复制",
 
   // actions - 编辑与通用操作

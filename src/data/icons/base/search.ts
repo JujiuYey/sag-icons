@@ -1,0 +1,3 @@
+export const search = `<circle data-tone="blue" cx="10" cy="10" r="8" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M13 6C12 5 11 4.5 10 4.5C9 4.5 8 5 7 6" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path data-tone="blue" d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />`;

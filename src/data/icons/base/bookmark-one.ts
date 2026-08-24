@@ -1,2 +1,2 @@
-export const bookmarkOne = `<path data-tone="blue" d="M6 3h12v18l-6-4-6 4V3Z" fill="currentColor" />
-<path data-tone="cyan" d="M9 7h6" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" />`;
+export const bookmarkOne = `<path data-tone="blue" d="M4 4C4 2.9 4.9 2 6 2H18C19.1 2 20 2.9 20 4V20C20 21.1 19.1 22 18 22H6C4.9 22 4 21.1 4 20V4Z" fill="currentColor" />
+<path data-tone="cyan" d="M10.5 13V4H16.5V13L13.5 9.864L10.5 13Z" fill="currentColor" />`;
